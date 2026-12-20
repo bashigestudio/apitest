@@ -141,6 +141,6 @@ Cursor连续续订了2个月后，不打算续订了，20美元/月并不算多�
 
 ## 国产大模型聚合平台推荐——官价5折、可开发票、稳定靠谱的API购买选择
 
-![国产大模型聚合平台](xueqiu.jpg)
-
 **[免费注册，充值消费可开发票](https://www.snowballapi.com/register?aff=i9xN)**
+
+![国产大模型聚合平台](xueqiu.jpg)
