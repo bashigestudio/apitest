@@ -132,6 +132,13 @@ Cursor连续续订了2个月后，不打算续订了，20美元/月并不算多�
 
 ![](wavespeed-opencode.jpg)
 
+## 国产大模型聚合平台推荐——官价5折、可开发票、稳定靠谱的API购买选择
+
+<a id="guochan-ai"></a>
+**[立即注册体验](https://www.snowballapi.com/register?aff=i9xN)**
+
+![国产大模型聚合平台](xueqiu.jpg)
+
 <a id="coding-demo"></a>
 ## 分享我用AI编程工具做的一些作品，文科生搞编程，让各位见笑了
 
@@ -140,9 +147,3 @@ Cursor连续续订了2个月后，不打算续订了，20美元/月并不算多�
 - [千里江山图在线赏析](https://qianlijiangshan.bashige.com/)，在线欣赏名画《千里江山图》，可放大6000倍看图片细节
 - [Best Guitar Tuner](https://guitartuner.bashige.com/)，免费在线的吉他调音器
 
-## 国产大模型聚合平台推荐——官价5折、可开发票、稳定靠谱的API购买选择
-
-<a id="guochan-ai"></a>
-**[免费注册，充值消费可开发票](https://www.snowballapi.com/register?aff=i9xN)**
-
-![国产大模型聚合平台](xueqiu.jpg)
