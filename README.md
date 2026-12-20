@@ -6,6 +6,7 @@
 - [巴士哥严选——稳定靠谱合规的Claude、GPT全系大模型中转聚合平台测评推荐！](#platform-review)
 - [我的Claude账户被封后，我用API对接到OpenCode编程工具](#wavespeed-opencode)
 - [几个AI编程的小玩意儿](#coding-demo)
+- [国产大模型聚合平台推荐，官价5折，可开发票](#guochan-ai)
 
 <a id="bashige-ai"></a>
 ## 先讲一下我鼓捣AI大模型的经历及这款大模型API检测工具的由来
@@ -141,6 +142,7 @@ Cursor连续续订了2个月后，不打算续订了，20美元/月并不算多�
 
 ## 国产大模型聚合平台推荐——官价5折、可开发票、稳定靠谱的API购买选择
 
+<a id="guochan-ai"></a>
 **[免费注册，充值消费可开发票](https://www.snowballapi.com/register?aff=i9xN)**
 
 ![国产大模型聚合平台](xueqiu.jpg)
