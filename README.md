@@ -6,7 +6,6 @@
 - [巴士哥严选——稳定靠谱合规的Claude、GPT全系大模型中转聚合平台测评推荐！](#platform-review)
 - [我的Claude账户被封后，我用API对接到OpenCode编程工具](#wavespeed-opencode)
 - [几个AI编程的小玩意儿](#coding-demo)
-- [国产大模型聚合平台推荐，官价5折，可开发票](#guochan-ai)
 
 <a id="bashige-ai"></a>
 ## 先讲一下我鼓捣AI大模型的经历及这款大模型API检测工具的由来
@@ -131,13 +130,6 @@ Cursor连续续订了2个月后，不打算续订了，20美元/月并不算多�
 封号邮件中有提到可以申诉，不过想了想，也没必要浪费这个时间折腾了。我只是一个小白，懂一些皮毛技术，哪有实力能跟Anthropic先进的风控技术斗智斗勇。Claude开启KYC身份验证机制后，一些大聪明花钱从非洲、东南亚那里搞了一些经过验证的成品账号，这种手法也不见得就能保证账号100%安全。除了注册手法、网络IP线路外，Claude还会从用户与大模型之间的交互中来判断是不是“不受支持的国家地区”的用户，除非你不跟Claude聊天，不然它总能找出一些蛛丝马迹来封禁账号。用来编程的话已经越来越离不开Claude Opus了，一天不用就浑身难受，Claude Opus越来越像毒品了，一旦上瘾，戒都戒不掉，只怪它太他妈好用了。最后还是选择了 **[新加坡WaveSpeed AI大模型聚合中转平台](https://wavespeed.ai/?ref=git)** 采用API调用的方式对接到OpenCode编程工具。现在OpenCode已经内置了WaveSpeed AI作为模型供应商，仅需填个Api Key就能直接使用了。
 
 ![](wavespeed-opencode.jpg)
-
-## 国产大模型聚合平台推荐——官价5折、可开发票、稳定靠谱的API购买选择
-
-<a id="guochan-ai"></a>
-**[立即注册体验](https://www.snowballapi.com/register?aff=i9xN)**，[详细介绍](https://github.com/bashigestudio/bestllm)。
-
-![国产大模型聚合平台](xueqiu.jpg)
 
 <a id="coding-demo"></a>
 ## 分享我用AI编程工具做的一些作品，文科生搞编程，让各位见笑了
